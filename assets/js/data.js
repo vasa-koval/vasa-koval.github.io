@@ -1053,9 +1053,12 @@ const TWO_COLOR_MAZE_TERMS_OF_SERVICE = {
         "Country: Ukraine.",
         "Legal Name: Kovalenko Vasyl Mykhailovych.",
         "Contact Address: 30 Osypa Sorokhteia St., Apt. 111, Ivano-Frankivsk, 76014, Ukraine.",
-        "Contact Email: bevalgames@gmail.com.",
-        "Contact Telephone: +380964528872.",
-        "Privacy Policy: https://vasa-koval.github.io/privacy.html?app=two-color-maze-game"
+        "Contact Telephone:",
+        { text: "+380964528872", href: "tel:+380964528872" },
+        "Contact Email:",
+        { text: "bevalgames@gmail.com", href: "mailto:bevalgames@gmail.com" },
+        "Privacy Policy:",
+        { text: "https://vasa-koval.github.io/privacy.html?app=two-color-maze-game", href: "https://vasa-koval.github.io/privacy.html?app=two-color-maze-game" }
       ]
     }
   ]
@@ -1286,9 +1289,12 @@ const ULTIMATE_MOD_CATALOG_TERMS_OF_SERVICE = {
         "Country: Ukraine.",
         "Legal Name: Kovalenko Vasyl Mykhailovych.",
         "Contact Address: 30 Osypa Sorokhteia St., Apt. 111, Ivano-Frankivsk, 76014, Ukraine.",
-        "Contact Email: bevalgames@gmail.com.",
-        "Contact Telephone: +380964528872.",
-        "Privacy Policy: https://vasa-koval.github.io/privacy.html?app=ultimate-mod-catalog-app"
+        "Contact Telephone:",
+        { text: "+380964528872", href: "tel:+380964528872" },
+        "Contact Email:",
+        { text: "bevalgames@gmail.com", href: "mailto:bevalgames@gmail.com" },
+        "Privacy Policy:",
+        { text: "https://vasa-koval.github.io/privacy.html?app=ultimate-mod-catalog-app", href: "https://vasa-koval.github.io/privacy.html?app=ultimate-mod-catalog-app" }
       ]
     }
   ]
